@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: btg-funds-platform
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/btg}
+    username: ${DB_USERNAME:btg}
+    password: ${DB_PASSWORD:btg}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+  flyway:
+    enabled: true
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+server:
+  port: ${SERVER_PORT:8080}
+app:
+  bootstrap:
+    admin-email: ${ADMIN_EMAIL:admin@btg.com}
+    admin-password: ${ADMIN_PASSWORD:Admin123!}
+  security:
+    jwt:
+      secret: ${JWT_SECRET:QmFzZTY0U3VwZXJTZWNyZXRLZXlGb3JCVEc0OktleTEyMzQ1Njc4OTAxMjM0NTY3ODkw}
+      expiration-millis: ${JWT_EXPIRATION_MILLIS:86400000}
+springdoc:
+  api-docs:
+    path: /v3/api-docs
