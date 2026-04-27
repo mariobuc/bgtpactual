@@ -49,6 +49,3 @@ La infraestructura AWS con Terraform está en `infra/terraform`.
 
 ## Postman
 La colección está en `postman/btg-funds.postman_collection.json`.
-
-## Nota sobre la URL del repositorio
-Este entorno no publica repositorios por sí solo. El código quedó listo para que se haga `git push` y se comparta la URL final al cliente.
